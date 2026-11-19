@@ -1,0 +1,17 @@
+/* RELIQUARY — base */
+html, body { font-family: var(--rq-serif) !important; color: var(--t-fg); }
+::selection { background: var(--rq-crimson); color: #F3E9D2; }
+:where(:focus-visible) { outline: 1px solid var(--rq-gold); outline-offset: 2px; }
+::-webkit-scrollbar { width: 7px; height: 7px; background: transparent; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--rq-gold-lo); border-radius: 0; }
+::-webkit-scrollbar-thumb:hover { background: var(--rq-gold); }
+::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+::-webkit-scrollbar-corner { background: transparent; }
+@keyframes mr-fade-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes rq-rise { from { transform: translateY(0); opacity: 0; } 10% { opacity: .9; } 85% { opacity: .5; } to { transform: translateY(-110vh); opacity: 0; } }
+@keyframes rq-flicker { 0%, 100% { transform: scale(1, 1) skewX(0); opacity: 1; } 25% { transform: scale(.94, 1.06) skewX(2deg); opacity: .92; } 50% { transform: scale(1.04, .95) skewX(-2deg); } 75% { transform: scale(.97, 1.03) skewX(1deg); opacity: .96; } }
+@keyframes rq-glow { 0%, 100% { opacity: .55; } 50% { opacity: .8; } }
+@keyframes rq-out { to { opacity: 0; visibility: hidden; } }
+@keyframes rq-draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes rq-in { from { opacity: 0; letter-spacing: .9em; } to { opacity: 1; } }

@@ -1,0 +1,104 @@
+/* RELIQUARY — the look */
+html :is(.UpdatesContainer .Name, .ShowcaseHeader .Focusable, .ShowcaseHeader .DialogDropDown_CurrentDisplay, .AppDetailsSection .SectionHeader, h2.SectionHeader, .HomeBox .Bar .Label) {
+    font-family: var(--rq-caps) !important; font-weight: 400 !important; font-variant: small-caps !important; text-transform: lowercase !important; letter-spacing: .14em !important; color: var(--rq-gold-hi) !important;
+}
+html :is(.UpdatesContainer .Name, .ShowcaseHeader .Focusable, .ShowcaseHeader .DialogDropDown_CurrentDisplay) { font-size: 20px !important; }
+html .UpdatesContainer .Name::before { content: "\2766  "; color: var(--rq-crimson); font-variant: normal; }
+html :is(.AppDetailsSection .SectionHeader, h2.SectionHeader) { font-size: 16px !important; padding-bottom: 6px !important; background: linear-gradient(90deg, var(--rq-gold-lo), transparent 80%) 0 100% / 100% 1px no-repeat !important; }
+html .AppDetailsSection .SectionHeader::before { content: "\2720" !important; width: auto !important; height: auto !important; margin-right: 10px; background: none !important; box-shadow: none !important; transform: none !important; border-radius: 0 !important; color: var(--rq-crimson) !important; font-variant: normal; }
+html :is(.PlayBar .PlayBarLabel, .UpdatesContainer .EventTime, .LeftListSizableContainer .SearchBar .MenuHeader .ViewName) {
+    font-family: var(--rq-caps) !important; font-size: 12px !important; font-weight: 400 !important; font-variant: small-caps !important; text-transform: lowercase !important; letter-spacing: .14em !important; font-style: normal; color: var(--t-fg-3) !important;
+}
+html .PlayBar :is(.LastPlayedInfo, .PlayBarDetailLabel) { font-family: var(--rq-serif) !important; font-size: 15px !important; font-style: italic; color: var(--t-fg) !important; }
+
+/* Title bar: carved stone */
+html .OuterFrame > .TopBar { background: linear-gradient(#17130F, #0E0C0A) !important; box-shadow: inset 0 -1px 0 var(--rq-gold-lo), 0 1px 0 #000 !important; }
+html .RootMenuBar .RootMenuButton .SteamButton::before { content: "\2720"; width: auto; height: auto; background: none; border-radius: 0; box-shadow: none; animation: none; font-size: 15px; color: var(--rq-crimson); }
+html .RootMenuBar .RootMenuButton .SteamButton::after { content: "Reliquary"; font-family: var(--rq-caps); font-variant: small-caps; font-size: 18px; letter-spacing: .26em; color: var(--rq-gold-hi); }
+html .RootMenuBar .RootMenuButton { font-family: var(--rq-caps) !important; font-variant: small-caps; font-size: 14px !important; letter-spacing: .08em !important; text-transform: lowercase !important; color: var(--t-fg-3) !important; border-radius: 0 !important; }
+html .RootMenuBar .RootMenuButton:hover { background: transparent !important; color: var(--rq-gold-hi) !important; }
+html .TitleBarControls .Button, html .TitleBarControls .AccountMenu { border-radius: 0 !important; background: transparent !important; box-shadow: inset 0 0 0 1px var(--t-line) !important; }
+html .TitleBarControls .Button:hover, html .TitleBarControls .AccountMenu:hover { box-shadow: inset 0 0 0 1px var(--rq-gold) !important; transform: none !important; }
+html .TitleBarControls .AccountMenu { font-family: var(--rq-caps) !important; font-variant: small-caps; font-size: 14px !important; letter-spacing: .06em; }
+html .TitleBarControls .AccountMenu .avatarHolder, html .TitleBarControls .AccountMenu img.avatar { border-radius: 50% !important; }
+html .TitleBarControls .AccountMenu .WalletBalance { background: transparent !important; color: var(--rq-gold) !important; }
+
+/* The great arch: the page sits in a gilded, round-topped window */
+html .MainPanel {
+    position: relative; overflow: hidden; padding-top: 12px !important; box-sizing: border-box; background: rgba(12,10,8,.94) !important; box-shadow: 0 20px 60px rgba(0,0,0,.7) !important;
+    border-radius: var(--rq-arch, 50% 50% 3px 3px / 50px 50px 3px 3px) !important; clip-path: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+}
+html .MainPanel::after {
+    content: "" !important; position: absolute !important; inset: 0 !important; pointer-events: none; z-index: 20; display: block !important; opacity: 1 !important; border: none !important; -webkit-mask: none !important; mask: none !important;
+    border-radius: inherit !important; box-shadow: var(--rq-frame), inset 0 30px 60px -30px rgba(0,0,0,.8) !important;
+    background:
+        linear-gradient(var(--rq-gold), var(--rq-gold)) 50% 0 / 2px 14px no-repeat,
+        radial-gradient(circle at 50% 18px, var(--rq-crimson) 0 4px, var(--rq-gold) 4.5px 6px, transparent 6.5px) !important;
+}
+
+/* The codex: the game list written on weathered parchment */
+html .Library > .Container > div:not(.MainPanel):first-child {
+    position: relative; border-radius: 2px !important; clip-path: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+    background: radial-gradient(120% 80% at 50% 50%, transparent 55%, rgba(70,45,20,.45) 100%),
+        radial-gradient(30% 20% at 20% 15%, rgba(120,80,30,.16), transparent 70%),
+        radial-gradient(25% 18% at 80% 70%, rgba(110,70,30,.14), transparent 70%),
+        radial-gradient(18% 12% at 60% 30%, rgba(90,60,25,.10), transparent 70%),
+        repeating-linear-gradient(8deg, rgba(90,60,30,.035) 0 2px, transparent 2px 7px),
+        var(--rq-parch) !important;
+    box-shadow: 0 0 0 1px #000, 0 0 0 3px var(--rq-gold-lo), 0 0 0 4px #000, 0 18px 40px rgba(0,0,0,.7), inset 0 0 40px rgba(60,35,10,.35) !important;
+    color: var(--rq-ink) !important;
+}
+html .Library > .Container > div:not(.MainPanel):first-child :is(.HomeBox .Bar .Label, .LeftListSizableContainer .SearchBar .MenuHeader .ViewName) { color: var(--rq-ink) !important; }
+html .Library > .Container > div:not(.MainPanel):first-child :is(svg, svg path) { fill: var(--rq-ink-2) !important; color: var(--rq-ink-2) !important; }
+html .HomeBox .Bar { color: var(--rq-ink) !important; }
+html .HomeBox .Bar.Selected { background: linear-gradient(90deg, rgba(122,31,43,.18), transparent) !important; box-shadow: inset 3px 0 0 var(--rq-crimson) !important; }
+html .HomeBox .Bar:hover { background: rgba(90,60,30,.10) !important; }
+html .SearchInput input.DialogInput, html .SearchInput input.DialogTextInputBase { border-radius: 0 !important; background-color: transparent !important; border: none !important; box-shadow: inset 0 -1px 0 var(--rq-ink-2) !important; font-family: var(--rq-serif) !important; font-style: italic; font-size: 14px !important; color: var(--rq-ink) !important; }
+html .SearchInput input.DialogInput::placeholder { color: var(--rq-ink-2) !important; }
+html .SearchInput input.DialogInput:focus { box-shadow: inset 0 -2px 0 var(--rq-crimson) !important; }
+html .ReactVirtualized__List .SectionName { font-family: var(--rq-caps) !important; font-variant: small-caps !important; text-transform: lowercase !important; letter-spacing: .14em !important; font-size: 13px !important; font-weight: 600 !important; color: var(--rq-crimson) !important; }
+html .ReactVirtualized__List .SectionName::before { content: "\2767 "; font-variant: normal; }
+html .ReactVirtualized__List .SectionRule { height: 1px !important; background: linear-gradient(90deg, var(--rq-ink-2), transparent) !important; opacity: .5; }
+html .ReactVirtualized__List .Container:has(> .GameListEntryContainer) { border-radius: 0 !important; }
+html body .ReactVirtualized__List .Container.Container.Container:has(> .GameListEntryContainer) .GameListEntryContainer > span { font-family: var(--rq-serif) !important; font-size: 14px !important; color: var(--rq-ink) !important; }
+html body .ReactVirtualized__List .Container.Container.Container:not(.Installed):has(> .GameListEntryContainer) .GameListEntryContainer > span { color: var(--rq-ink-2) !important; font-style: italic; opacity: .8; }
+html .ReactVirtualized__List .Container:has(> .GameListEntryContainer):hover { background: rgba(90,60,30,.12) !important; }
+html body .ReactVirtualized__List .Container.Container.Container:not(.Selected):has(> .GameListEntryContainer):hover .GameListEntryContainer > span { color: var(--rq-crimson) !important; }
+html .ReactVirtualized__List .Container:has(> .GameListEntryContainer):hover .GameListEntryContainer { transform: none !important; }
+html body .ReactVirtualized__List .Container.Container.Container.Selected.Selected:has(> .GameListEntryContainer) { background: linear-gradient(90deg, var(--rq-crimson), color-mix(in srgb, var(--rq-crimson) 75%, transparent)) !important; box-shadow: inset 0 1px 0 rgba(255,220,180,.12) !important; }
+html body .ReactVirtualized__List .Container.Container.Container.Selected.Selected:has(> .GameListEntryContainer) .GameListEntryContainer > span { color: #F3E9D2 !important; font-style: normal !important; opacity: 1 !important; }
+html .ReactVirtualized__List .Container.Selected:has(> .GameListEntryContainer)::before { display: none !important; }
+html .ReactVirtualized__List .Container.Running:has(> .GameListEntryContainer) .GameListEntryContainer > span::after { content: "  \2015 awakened"; font-style: italic; color: var(--rq-crimson); font-size: 12px; }
+html body .ReactVirtualized__List .Container.Container.Container.Selected.Running:has(> .GameListEntryContainer) .GameListEntryContainer > span::after { color: var(--rq-gold-hi); }
+html .ReactVirtualized__List .GameListEntryContainer img { filter: sepia(.35) contrast(1.05); }
+html .Library > .Container > div:not(.MainPanel):first-child ::-webkit-scrollbar-thumb { background: var(--rq-ink-2); }
+
+/* Home */
+html .UpdatesContainer { background: transparent !important; }
+html .UpdatesContainer .HoversEnabled, html .LibraryItemBox, html .LibraryItemBox > * { border-radius: 2px !important; }
+html .LibraryItemBox { box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--rq-gold-lo) !important; transition: box-shadow .3s, transform .3s, filter .3s !important; filter: saturate(.85) brightness(.92); }
+html .LibraryItemBox:hover { transform: translateY(-4px) !important; filter: none; box-shadow: 0 0 0 1px #000, 0 0 0 2px var(--rq-gold), 0 0 26px rgba(255,150,60,.25), 0 16px 34px rgba(0,0,0,.7) !important; }
+html .LibraryItemBoxShine { display: none !important; }
+html .PageLeft, html .PageRight { border-radius: 0 !important; background: var(--rq-stone-2) !important; box-shadow: inset 0 0 0 1px var(--rq-gold-lo) !important; }
+
+/* Game page */
+html .AppDetailsMain .TopCapsule { border-radius: 0 !important; }
+html .AppDetailsMain .PlayBar > .InnerContainer { border-radius: 0 !important; background: linear-gradient(#1A1612, #110E0B) !important; box-shadow: var(--rq-frame) !important; }
+html .PlayButton.ButtonChild { border-radius: 2px !important; background: linear-gradient(#8E2634, var(--rq-crimson) 60%, #5A1520) !important; box-shadow: inset 0 0 0 1px var(--rq-gold), inset 0 0 0 3px #3A0D14, inset 0 0 0 4px var(--rq-gold-lo), 0 6px 18px rgba(0,0,0,.6) !important; animation: none !important; }
+html .PlayButton.ButtonChild .ButtonText { font-family: var(--rq-caps) !important; font-variant: small-caps !important; text-transform: lowercase !important; font-weight: 400 !important; font-size: 20px !important; letter-spacing: .3em !important; color: #F3E3C0 !important; }
+html .PlayButton.ButtonChild svg, html .PlayButton.ButtonChild svg path { fill: var(--rq-gold-hi) !important; }
+html .PlayButton.ButtonChild::after { display: none !important; }
+html .PlayButton.ButtonChild:hover { filter: brightness(1.15); box-shadow: inset 0 0 0 1px var(--rq-gold-hi), inset 0 0 0 3px #3A0D14, inset 0 0 0 4px var(--rq-gold), 0 0 24px rgba(255,140,60,.3) !important; transform: none !important; }
+html .PlayBar .RightControls .MenuButton { border-radius: 0 !important; background: transparent !important; box-shadow: inset 0 0 0 1px var(--rq-gold-lo) !important; }
+html .LinksSection .LinkInner { border-radius: 0 !important; background: transparent !important; box-shadow: none !important; color: var(--rq-gold) !important; font-family: var(--rq-caps) !important; font-variant: small-caps; text-transform: lowercase !important; font-size: 15px !important; letter-spacing: .12em !important; }
+html .LinksSection .LinkInner:hover { color: var(--rq-gold-hi) !important; text-shadow: 0 0 10px rgba(255,190,110,.35); transform: none !important; }
+html .AppDetailsSection:not(.LinksSection) > .Panel, html .PartnerEvent.Event { border-radius: 0 !important; background: rgba(20,17,14,.9) !important; box-shadow: inset 0 0 0 1px var(--rq-gold-lo) !important; }
+html .PartnerEventFeaturedHeader { background: var(--rq-crimson) !important; color: #F3E3C0 !important; font-family: var(--rq-caps) !important; font-variant: small-caps; letter-spacing: .16em; }
+html .ProgressBar .Unlocked, html .ProgressBar [class*="Unlocked"], html .PlayBar .DetailsProgressBar { border-radius: 0 !important; background: linear-gradient(var(--rq-gold-hi), var(--rq-gold)) !important; box-shadow: 0 0 6px rgba(255,190,110,.3) !important; }
+html .ProgressBar, html .PlayBar .DetailsProgressContainer { border-radius: 0 !important; background: #000 !important; box-shadow: inset 0 0 0 1px var(--rq-gold-lo) !important; }
+
+/* Startup: the doors of the archive */
+html .od-boot.rq-doors { position: fixed; inset: 0; z-index: 10000; pointer-events: none; background: radial-gradient(60% 50% at 50% 50%, #1A120C, #050403); display: grid; place-items: center; text-align: center; animation: rq-out 600ms ease 3200ms forwards; }
+html .od-boot.rq-doors .orn { width: 360px; height: 1px; margin: 0 auto; background: linear-gradient(90deg, transparent, var(--rq-gold), transparent); animation: rq-draw 1.2s ease backwards; }
+html .od-boot.rq-doors .t { margin: 18px 0; font: 40px var(--rq-caps); font-variant: small-caps; letter-spacing: .4em; padding-left: .4em; color: var(--rq-gold-hi); text-shadow: 0 0 24px rgba(255,170,80,.25); animation: rq-in 1.6s ease .3s backwards; }
+html .od-boot.rq-doors .s { margin-top: 18px; font: italic 15px var(--rq-serif); letter-spacing: .1em; color: var(--t-fg-3); animation: rq-in 1.2s ease 1.2s backwards; }

@@ -1,0 +1,38 @@
+/* RELIQUARY — tokens. Obsidian black, antique gold, dark crimson, weathered parchment. */
+:root {
+    --rq-bg: #090807;
+    --rq-stone: #14110E;
+    --rq-stone-2: #1C1814;
+    --rq-gold: var(--rq-p-gold, #B9975B);
+    --rq-gold-hi: color-mix(in srgb, var(--rq-gold) 70%, #FFF2CF);
+    --rq-gold-lo: color-mix(in srgb, var(--rq-gold) 45%, #000);
+    --rq-crimson: var(--rq-p-crimson, #7A1F2B);
+    --rq-parch: var(--rq-p-parch, #C9BFA6);
+    --rq-ink: #2A1E14;
+    --rq-ink-2: #5A4532;
+    --rq-g-20: color-mix(in srgb, var(--rq-gold) 20%, transparent);
+    --rq-g-40: color-mix(in srgb, var(--rq-gold) 40%, transparent);
+    --rq-serif: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    --rq-caps: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    --rq-frame: inset 0 0 0 1px var(--rq-gold-lo), inset 0 0 0 4px var(--rq-bg), inset 0 0 0 5px var(--rq-g-40);
+    --t-accent: var(--rq-gold);
+    --t-accent-2: var(--rq-crimson);
+    --t-alert: #B0303F;
+    --t-bg: var(--rq-bg);
+    --t-panel: var(--rq-stone);
+    --t-ink: var(--rq-ink);
+    --t-fg: #E6DCC6;
+    --t-fg-2: #B9AD94;
+    --t-fg-3: #857963;
+    --t-fg-4: #574E40;
+    --t-line: rgba(185,151,91,.16);
+    --mr-r: 2px; --mr-r-lg: 2px; --mr-r-md: 2px; --mr-r-sm: 2px; --mr-r-pill: 2px;
+    --mr-glass: var(--rq-stone); --mr-glass-strong: var(--rq-stone-2); --mr-glass-solid: var(--rq-stone);
+    --mr-glass-filter: none; --mr-glass-edge: inset 0 0 0 1px var(--t-line);
+    --mr-font: var(--rq-serif); --mr-font-display: var(--rq-caps); --mr-font-mono: var(--rq-serif);
+    --mr-grad: linear-gradient(var(--rq-gold-hi), var(--rq-gold));
+    --mr-grad-soft: linear-gradient(90deg, var(--rq-g-20), transparent 85%);
+    --mr-on-accent: #120E0A;
+    --mr-t-1: 120ms; --mr-t-2: 220ms; --mr-t-3: 380ms;
+    --mr-spot: none;
+}

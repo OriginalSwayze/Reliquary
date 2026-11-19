@@ -1,0 +1,16 @@
+/* Reliquary — the "Sign in to Steam" window. */
+@import url("./core/alias.css");
+@import url("./core/tokens.css");
+@import url("./core/base.css");
+@import url("./core/backdrop.css");
+html .Login, html .Login.AnimatedBackground, html .LoginAnimatedBackground,
+html .Login .LoginStatusContainer, html .Login .SpinnerLoaderContainer { background: transparent !important; }
+html .Login.AnimatedBackground::before, html .LoginAnimatedBackground::after, html .Login video { display: none !important; }
+html .Login .SpinnerLoaderContainer { position: relative; }
+html .Login .SpinnerLoaderContainer > img { opacity: 0 !important; }
+/* RELIQUARY sign-in */
+html .Login .SpinnerLoaderContainer::before { content: "The seals are breaking"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font: italic 16px "Palatino Linotype", Georgia, serif; letter-spacing: .14em; color: #B9975B; white-space: nowrap; animation: rq-glow 1.6s infinite; }
+html .Login .LoadingStatus, html .Login .LoadingStatus > .LoginStatus { font-family: "Palatino Linotype", Georgia, serif !important; font-variant: small-caps; letter-spacing: .14em; color: #B9AD94 !important; }
+html .Login .ProgressBar { border-radius: 0 !important; background: #B9975B !important; }
+html .Login .Avatar img { border-radius: 50% !important; box-shadow: 0 0 0 2px #B9975B, 0 0 0 4px #000 !important; }
+html .Login .UserContainer > .PersonaName { font-family: "Palatino Linotype", Georgia, serif !important; font-variant: small-caps; letter-spacing: .2em; color: #E6DCC6 !important; }

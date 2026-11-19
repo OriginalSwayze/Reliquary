@@ -1,0 +1,19 @@
+/* Reliquary — context menus and dropdown menus (each is its own window). */
+@import url("./core/alias.css");
+@import url("./core/tokens.css");
+@import url("./core/base.css");
+html, body { background: transparent !important; }
+html body .contextMenu.ContextMenuPosition,
+html body .contextMenu { background: transparent !important; border: none !important; box-shadow: none !important; }
+/* RELIQUARY menus: a parchment slip */
+html .contextMenu .contextMenuContents, html .contextMenu .NotificationsMenu { border-radius: 0 !important; border: 1px solid #000 !important; background: radial-gradient(120% 80% at 50% 50%, transparent 55%, rgba(70,45,20,.45) 100%),
+        radial-gradient(30% 20% at 20% 15%, rgba(120,80,30,.16), transparent 70%),
+        radial-gradient(25% 18% at 80% 70%, rgba(110,70,30,.14), transparent 70%),
+        radial-gradient(18% 12% at 60% 30%, rgba(90,60,25,.10), transparent 70%),
+        repeating-linear-gradient(8deg, rgba(90,60,30,.035) 0 2px, transparent 2px 7px),
+        var(--rq-parch, #C9BFA6) !important; padding: 4px !important; box-shadow: 0 0 0 2px #6A5536, 0 16px 40px rgba(0,0,0,.7) !important; }
+html .contextMenu .contextMenuContents .contextMenuItem { border-radius: 0 !important; padding: 6px 14px !important; background: transparent !important; color: #2A1E14 !important; font-family: "Palatino Linotype", Georgia, serif !important; font-size: 14px !important; }
+html .contextMenu .contextMenuContents .contextMenuItem:not(.disabled):is(:hover,:focus,.active) { background: var(--rq-crimson, #7A1F2B) !important; color: #F3E9D2 !important; }
+html .contextMenu .contextMenuContents .contextMenuItem.disabled { opacity: .45; }
+html .contextMenu .contextMenuContents hr.Separator, html .contextMenu hr { border: none !important; height: 1px !important; margin: 4px 0 !important; background: rgba(42,30,20,.3) !important; }
+html .contextMenu .contextMenuContents .contextMenuItem.ContextMenuAction svg :is(path,polygon,rect,circle) { fill: currentColor !important; }

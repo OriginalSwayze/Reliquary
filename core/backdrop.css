@@ -1,0 +1,28 @@
+/* RELIQUARY — a vault in darkness: a faint arch of light above, crimson low at the floor, rising embers. */
+html { background: var(--rq-bg) !important; }
+body { background: transparent !important; }
+html::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+        radial-gradient(50% 40% at 50% -5%, color-mix(in srgb, var(--rq-gold) 12%, transparent), transparent 75%),
+        radial-gradient(70% 35% at 50% 110%, color-mix(in srgb, var(--rq-crimson) 30%, transparent), transparent 75%),
+        repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 1px, transparent 1px 120px),
+        repeating-linear-gradient(0deg, rgba(0,0,0,.22) 0 1px, transparent 1px 60px),
+        linear-gradient(#0D0B09, #070605); }
+html::after { content: ""; position: fixed; left: 0; right: 0; bottom: -20px; height: 100vh; z-index: -1; pointer-events: none; opacity: var(--rq-embers, 1);
+    background:
+        radial-gradient(1.5px 1.5px at 8% 100%, #FFB05A, transparent),
+        radial-gradient(1px 1px at 23% 96%, #FF8A3A, transparent),
+        radial-gradient(2px 2px at 41% 99%, #FFC27A, transparent),
+        radial-gradient(1px 1px at 57% 97%, #FF9A4A, transparent),
+        radial-gradient(1.5px 1.5px at 72% 100%, #FFB05A, transparent),
+        radial-gradient(1px 1px at 88% 98%, #FF8A3A, transparent);
+    animation: rq-rise 14s linear infinite; }
+body::before { content: ""; position: fixed; left: 0; right: 0; bottom: -20px; height: 100vh; z-index: -1; pointer-events: none; opacity: var(--rq-embers, 1);
+    background:
+        radial-gradient(1px 1px at 14% 100%, #FFB05A, transparent),
+        radial-gradient(1.5px 1.5px at 33% 97%, #FF8A3A, transparent),
+        radial-gradient(1px 1px at 49% 100%, #FFC27A, transparent),
+        radial-gradient(1.5px 1.5px at 66% 98%, #FF9A4A, transparent),
+        radial-gradient(1px 1px at 94% 99%, #FFB05A, transparent);
+    animation: rq-rise 19s linear 6s infinite; }
+.Wrapper.ForceOpaqueBackground, .FocusNavigationRoot, .Root, .OuterFrame, .ContentFrame { background: transparent !important; }

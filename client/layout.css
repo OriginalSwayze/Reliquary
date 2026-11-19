@@ -1,0 +1,57 @@
+html .od-hud, html .TopBar .od-hud, html .TopBar .od-hud * { pointer-events: none !important; }
+/* ==========================================================================
+   RELIQUARY — layout: the archive's nave.
+     · Left: the codex, the game list written on a weathered parchment leaf
+     · Right: the page set in a great round-topped arch with a gilded frame
+       and a crimson keystone
+     · Navigation is carved into a stone lintel, centred: I · II · III · IV
+     · Lower right, at the foot of the arch: a votive candle that burns down
+       through the hour, with the hour in numerals
+   ========================================================================== */
+html .Library > .Container { padding: 16px 22px 22px !important; gap: 22px !important; }
+html .Library > .Container > .LibraryWindowDivider { opacity: 0; }
+html .Library > .Container > div:not(.MainPanel):first-child { padding-bottom: 54px !important; box-sizing: border-box; }
+
+/* The lintel */
+html .TopBar > .SuperNavBar { justify-content: center !important; }
+html .SuperNavBar .SuperNav {
+    background: linear-gradient(#211B15, #15110D) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; gap: 0 !important; padding: 0 18px !important;
+    box-shadow: inset 0 0 0 1px var(--rq-gold-lo), inset 0 0 0 3px #0A0806, inset 0 0 0 4px var(--rq-g-20), 0 4px 10px rgba(0,0,0,.6) !important; border-radius: 0 !important;
+    clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 14px 100%, 0 50%);
+}
+html .SuperNav > svg.Arrow { display: none !important; }
+html .SuperNav .SuperNavMenu > .MenuButton {
+    height: 30px !important; padding: 0 12px !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important;
+    font-family: var(--rq-caps) !important; font-variant: small-caps !important; font-weight: 400 !important; font-size: 15px !important; letter-spacing: .1em !important; text-transform: lowercase !important; color: var(--t-fg-3) !important;
+}
+html .SuperNav .SuperNavMenu > .MenuButton::before { display: inline !important; position: static !important; font-variant: normal; font-size: 12px; letter-spacing: .1em; color: var(--rq-gold-lo); margin-right: 9px; }
+html .SuperNav .SuperNavMenu:nth-last-child(4) > .MenuButton::before { content: "I"; }
+html .SuperNav .SuperNavMenu:nth-last-child(3) > .MenuButton::before { content: "II"; }
+html .SuperNav .SuperNavMenu:nth-last-child(2) > .MenuButton::before { content: "III"; }
+html .SuperNav .SuperNavMenu:nth-last-child(1) > .MenuButton::before { content: "IV"; }
+html .SuperNav .SuperNavMenu + .SuperNavMenu > .MenuButton { background: radial-gradient(circle, var(--rq-gold-lo) 0 1.5px, transparent 2px) 0 50% / 4px 4px no-repeat !important; }
+html .SuperNav .SuperNavMenu:hover > .MenuButton { color: var(--rq-gold-hi) !important; }
+html.mr-js .SuperNav .SuperNavMenu.Selected > .MenuButton, html .SuperNav .SuperNavMenu.Selected > .MenuButton { color: var(--rq-gold-hi) !important; text-shadow: 0 0 12px rgba(255,190,110,.4); }
+html .SuperNav .SuperNavMenu.Selected > .MenuButton::before { color: var(--rq-crimson) !important; }
+html .SuperNav .mr-nav-indicator { display: none !important; }
+
+/* The votive candle */
+html .od-hud {
+    position: fixed !important; right: 36px; bottom: 30px; width: 64px; height: 150px; margin: 0 !important; z-index: 32; pointer-events: none;
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+}
+html .od-hud .glow { position: absolute; left: 50%; bottom: calc(var(--h) + 40px); width: 120px; height: 120px; margin-left: -60px; border-radius: 50%; background: radial-gradient(circle, rgba(255,170,80,.28), transparent 65%); animation: rq-glow 3s ease-in-out infinite; }
+html .od-hud .flame { position: relative; width: 10px; height: 22px; margin-bottom: 1px; border-radius: 50% 50% 45% 45% / 70% 70% 30% 30%; background: radial-gradient(60% 40% at 50% 80%, #FFF4D0, #FFC25A 45%, #E86A1A 80%, transparent); box-shadow: 0 0 12px rgba(255,170,80,.7); transform-origin: 50% 100%; animation: rq-flicker 1.6s ease-in-out infinite; }
+html .od-hud .wick { width: 2px; height: 5px; background: #1A100A; }
+html .od-hud .wax { position: relative; width: 26px; height: var(--h); border-radius: 3px 3px 1px 1px; background: linear-gradient(90deg, #A89B83, #E6DCC6 35%, #F2EAD6 50%, #C8BBA0 80%, #8C8068); box-shadow: inset 0 3px 0 rgba(255,255,255,.25); }
+html .od-hud .wax::before { content: ""; position: absolute; left: 3px; top: 2px; width: 5px; height: 14px; border-radius: 0 0 3px 3px; background: #EFE6D0; }
+html .od-hud .dish { width: 58px; height: 8px; border-radius: 50%; background: linear-gradient(var(--rq-gold-hi), var(--rq-gold-lo)); box-shadow: 0 3px 6px rgba(0,0,0,.7); }
+html .od-hud .hr { margin-top: 8px; font: 13px var(--rq-caps); font-variant: small-caps; letter-spacing: .2em; color: var(--rq-gold); white-space: nowrap; text-shadow: 0 1px 0 #000; }
+
+/* Archive tools beneath the codex */
+html .BottomBar { left: 30px !important; right: auto !important; bottom: 32px !important; width: auto !important; margin: 0 !important; gap: 6px !important; padding: 0 !important; z-index: 31; }
+html .BottomBar::before { display: none !important; }
+html .BottomBar .DownloadStatus::before, html .BottomBar .DownloadStatus::after { display: none !important; }
+html .BottomBar :is(.AddGameButton, .DownloadStatus, .FriendsButton) { border-radius: 0 !important; background: transparent !important; box-shadow: inset 0 0 0 1px rgba(90,69,50,.5) !important; color: var(--rq-ink) !important; font-family: var(--rq-caps) !important; font-variant: small-caps; text-transform: lowercase !important; letter-spacing: .08em; }
+html .BottomBar :is(.AddGameButton, .DownloadStatus, .FriendsButton):hover { box-shadow: inset 0 0 0 1px var(--rq-crimson) !important; color: var(--rq-crimson) !important; background: rgba(122,31,43,.08) !important; }
+html .BottomBar :is(.AddGameButton, .DownloadStatus, .FriendsButton) :is(svg, svg path) { fill: currentColor !important; }
